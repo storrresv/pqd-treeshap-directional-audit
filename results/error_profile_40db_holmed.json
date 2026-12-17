@@ -1,0 +1,127 @@
+{
+  "note": "Post-hoc diagnostic error characterisation at 40 dB (consistent FN/FP defined as misclassified in >= 5/10 seeds).",
+  "MannWhitney_Holm_m7": [
+    {
+      "Variable": "trans_amp_pu",
+      "n_FN": 20,
+      "n_TP": 340,
+      "FN_mean": 0.4171696887929446,
+      "FN_median": 0.400816677808256,
+      "TP_mean": 0.5578924776839953,
+      "TP_median": 0.567496823353917,
+      "MannWhitney_U": 1537.0,
+      "p_value_2s": 3.822925424214731e-05,
+      "rank_biserial_r": -0.5479411764705882,
+      "p_Holm_m7": 0.00022937552545288387,
+      "survives_Holm_005": true
+    },
+    {
+      "Variable": "trans_freq_hz",
+      "n_FN": 20,
+      "n_TP": 340,
+      "FN_mean": 510.3181534381648,
+      "FN_median": 489.58718884167695,
+      "TP_mean": 585.0773711262138,
+      "TP_median": 562.9460079415062,
+      "MannWhitney_U": 2517.0,
+      "p_value_2s": 0.0510356671434198,
+      "rank_biserial_r": -0.2597058823529412,
+      "p_Holm_m7": 0.1531070014302594,
+      "survives_Holm_005": false
+    },
+    {
+      "Variable": "trans_tau_s",
+      "n_FN": 20,
+      "n_TP": 340,
+      "FN_mean": 0.0067641277134971,
+      "FN_median": 0.0066951084062843,
+      "TP_mean": 0.0082521500043957,
+      "TP_median": 0.0083804721129776,
+      "MannWhitney_U": 2135.0,
+      "p_value_2s": 0.0051776275412065,
+      "rank_biserial_r": -0.3720588235294118,
+      "p_Holm_m7": 0.020710510164826,
+      "survives_Holm_005": true
+    },
+    {
+      "Variable": "HF_Impulsivity",
+      "n_FN": 20,
+      "n_TP": 340,
+      "FN_mean": 2.8121664424713457,
+      "FN_median": 2.0021278231539306,
+      "TP_mean": 6.239737628983118,
+      "TP_median": 6.3143313503944185,
+      "MannWhitney_U": 1150.0,
+      "p_value_2s": 6.572974730545326e-07,
+      "rank_biserial_r": -0.6617647058823529,
+      "p_Holm_m7": 4.601082311381728e-06,
+      "survives_Holm_005": true
+    },
+    {
+      "Variable": "Ew_D3",
+      "n_FN": 20,
+      "n_TP": 340,
+      "FN_mean": 0.0064128760499352,
+      "FN_median": 0.0033643235094363,
+      "TP_mean": 0.0046571414296474,
+      "TP_median": 0.0029320313797597,
+      "MannWhitney_U": 3611.0,
+      "p_value_2s": 0.6416386758136392,
+      "rank_biserial_r": 0.0620588235294117,
+      "p_Holm_m7": 0.6416386758136392,
+      "survives_Holm_005": false
+    },
+    {
+      "Variable": "Ew_D4",
+      "n_FN": 20,
+      "n_TP": 340,
+      "FN_mean": 0.006033289205282,
+      "FN_median": 0.0035393641400293,
+      "TP_mean": 0.0042838502044926,
+      "TP_median": 0.0020539583421039,
+      "MannWhitney_U": 4197.0,
+      "p_value_2s": 0.0782322333560968,
+      "rank_biserial_r": 0.2344117647058823,
+      "p_Holm_m7": 0.1564644667121936,
+      "survives_Holm_005": false
+    },
+    {
+      "Variable": "THD",
+      "n_FN": 20,
+      "n_TP": 340,
+      "FN_mean": 0.1236356937581876,
+      "FN_median": 0.1217973887674823,
+      "TP_mean": 0.0730558495248141,
+      "TP_median": 0.0398783377708973,
+      "MannWhitney_U": 4937.0,
+      "p_value_2s": 0.0006809083906747,
+      "rank_biserial_r": 0.4520588235294118,
+      "p_Holm_m7": 0.0034045419533735,
+      "survives_Holm_005": true
+    }
+  ],
+  "Fisher_Exact_OR_95CI": {
+    "FN_Harmonics_and_SagSwell": {
+      "FN_count": "16/20",
+      "TP_count": "104/340",
+      "sample_OR": 9.076923076923077,
+      "conditional_MLE_OR": 9.017724091186656,
+      "OR_CI95": [
+        2.8181072868581096,
+        37.96928281888773
+      ],
+      "p_fisher_2s": 1.4486766340114068e-05
+    },
+    "FP_Harmonics_and_SagSwell": {
+      "FP_count": "19/21",
+      "TN_count": "101/339",
+      "sample_OR": 22.386138613861387,
+      "conditional_MLE_OR": 22.20067787652553,
+      "OR_CI95": [
+        5.201560588234603,
+        200.11603539652438
+      ],
+      "p_fisher_2s": 3.3586031104815636e-08
+    }
+  }
+}

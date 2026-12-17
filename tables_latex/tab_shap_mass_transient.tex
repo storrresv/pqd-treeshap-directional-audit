@@ -1,0 +1,21 @@
+\begin{table*}[htbp]
+\centering
+\caption{Relative (\%) and total mean absolute interventional TreeSHAP attribution mass (log-odds) across feature families for oscillatory transient detection from 40~dB to 10~dB}\label{tab1}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lcccccccc@{}}
+\toprule
+\makecell{SNR\\(dB)} & \makecell{HF3\\Family\\(\%)} & \makecell{Magnitude\\Family\\(\%)} & \makecell{THD\\(\%)} & \makecell{Crest\\Factor\\(\%)} & \makecell{Ew\_D1\\(\%)} & \makecell{Ew\_D2\\(\%)} & \makecell{Contextual\\Subtotal\\(\%)} & \makecell{Total\\$\sum\mathbb{E}[|\phi_j|]$} \\
+\midrule
+40 & 73.47 & 14.66 & 8.46 & 0.91 & 1.26 & 1.24 & 11.87 & 8.99 \\
+35 & 73.62 & 15.02 & 8.66 & 0.88 & 0.53 & 1.29 & 11.36 & 8.86 \\
+30 & 73.17 & 15.57 & 8.66 & 0.81 & 0.65 & 1.13 & 11.25 & 8.68 \\
+25 & 72.92 & 16.77 & 8.45 & 0.66 & 0.49 & 0.71 & 10.32 & 8.11 \\
+20 & 73.92 & 16.31 & 7.68 & 0.65 & 0.62 & 0.82 & 9.77 & 7.07 \\
+15 & 72.54 & 16.69 & 8.30 & 0.88 & 0.54 & 1.05 & 10.77 & 5.08 \\
+10 & 71.58 & 12.03 & 12.93 & 1.27 & 1.36 & 0.84 & 16.39 & 2.94 \\
+\bottomrule
+\end{tabular*}
+\vspace{4pt}
+\parbox{\textwidth}{\footnotesize Note: Values correspond to the 10-seed mixed-SNR XGBoost mean-SHAP ensemble ($\bar{\phi}$). HF3 Family comprises HF\_Impulsivity, Ew\_D3, and Ew\_D4; Magnitude Family comprises RMS\_min, RMS\_max, and Fundamental\_Amplitude; Contextual Subtotal sums THD, Crest\_Factor, Ew\_D1, and Ew\_D2 (rows sum to 100\% within $\pm 0.01\%$ rounding). Total $\sum\mathbb{E}[|\phi_j|]$ is reported in log-odds units.}
+\end{table*}

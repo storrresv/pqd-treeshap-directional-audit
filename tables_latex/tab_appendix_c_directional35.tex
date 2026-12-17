@@ -1,0 +1,58 @@
+\begin{table*}[htbp]
+\centering
+\caption{Complete directional discrimination scores ($\text{AUC}_{\text{signed}}$) and Holm-adjusted statistical significance across all 35 disturbance contrasts and SNR levels}\label{tab:appendix_c1}
+\scriptsize
+\setlength{\tabcolsep}{1.8pt}
+\renewcommand{\arraystretch}{0.80}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lcccccccc@{}}
+\toprule
+\shortstack[l]{Target Label\\(Contrast)} & \shortstack{SNR\\(dB)} & \shortstack{Physical\\Signature\\($\text{AUC}_{\text{Phys}}$)} & \shortstack{Alternative\\Signature\\($\text{AUC}_{\text{Alt}}$)} & $\Delta\text{AUC}$ & \shortstack{95\% Boot CI\\for $\Delta\text{AUC}$} & \shortstack{$p_{\text{perm}}$\\(raw)} & \shortstack{$p_{\text{Holm}}$\\(family)} & \shortstack{$p_{\text{DeLong}}$\\(check)} \\
+\midrule
+\multicolumn{9}{@{}l}{\textit{Primary contrasts (frozen protocol v2.0.0, $m = 28$ tests)}} \\
+\midrule
+\multirow{7}{*}{\shortstack[l]{Transient\\(Transient vs\\Normal)}} & 40 & HF3 (0.9762) & Mag. (0.6793) & 0.2969 & [0.2407, 0.3484] & $<5.0 \times 10^{-5}$ & 0.00140 & $<10^{-10}$ \\
+ & 35 & HF3 (0.9762) & Mag. (0.6801) & 0.2961 & [0.2396, 0.3471] & $<5.0 \times 10^{-5}$ & 0.00140 & $<10^{-10}$ \\
+ & 30 & HF3 (0.9749) & Mag. (0.6808) & 0.2941 & [0.2376, 0.3460] & $<5.0 \times 10^{-5}$ & 0.00140 & $<10^{-10}$ \\
+ & 25 & HF3 (0.9723) & Mag. (0.6801) & 0.2922 & [0.2398, 0.3421] & $<5.0 \times 10^{-5}$ & 0.00140 & $<10^{-10}$ \\
+ & 20 & HF3 (0.9677) & Mag. (0.6567) & 0.3110 & [0.2570, 0.3616] & $<5.0 \times 10^{-5}$ & 0.00140 & $<10^{-10}$ \\
+ & 15 & HF3 (0.9360) & Mag. (0.6117) & 0.3243 & [0.2691, 0.3758] & $<5.0 \times 10^{-5}$ & 0.00140 & $<10^{-10}$ \\
+ & 10 & HF3 (0.8180) & Mag. (0.5379) & 0.2800 & [0.2257, 0.3339] & $<5.0 \times 10^{-5}$ & 0.00140 & $<10^{-10}$ \\
+\midrule
+\multirow{7}{*}{\shortstack[l]{Sag\\(Sag vs\\Normal)}} & 40 & RMS\_min (1.0000) & HF3 (0.6149) & 0.3851 & [0.3257, 0.4510] & $<5.0 \times 10^{-5}$ & 0.00140 & $<10^{-10}$$^\dagger$ \\
+ & 35 & RMS\_min (1.0000) & HF3 (0.6883) & 0.3117 & [0.2520, 0.3712] & $<5.0 \times 10^{-5}$ & 0.00140 & $<10^{-10}$$^\dagger$ \\
+ & 30 & RMS\_min (1.0000) & HF3 (0.6562) & 0.3438 & [0.2826, 0.4089] & $<5.0 \times 10^{-5}$ & 0.00140 & $<10^{-10}$$^\dagger$ \\
+ & 25 & RMS\_min (1.0000) & HF3 (0.5951) & 0.4049 & [0.3450, 0.4676] & $<5.0 \times 10^{-5}$ & 0.00140 & $<10^{-10}$$^\dagger$ \\
+ & 20 & RMS\_min (1.0000) & HF3 (0.6098) & 0.3902 & [0.3283, 0.4544] & $<5.0 \times 10^{-5}$ & 0.00140 & $<10^{-10}$$^\dagger$ \\
+ & 15 & RMS\_min (1.0000) & HF3 (0.5686) & 0.4314 & [0.3726, 0.4939] & $<5.0 \times 10^{-5}$ & 0.00140 & $<10^{-10}$$^\dagger$ \\
+ & 10 & RMS\_min (1.0000) & HF3 (0.4028) & 0.5972 & [0.5425, 0.6492] & $<5.0 \times 10^{-5}$ & 0.00140 & $<10^{-10}$$^\dagger$ \\
+\midrule
+\multirow{7}{*}{\shortstack[l]{Swell\\(Swell vs\\Normal)}} & 40 & RMS\_max (1.0000) & HF3 (0.6226) & 0.3774 & [0.3186, 0.4387] & $<5.0 \times 10^{-5}$ & 0.00140 & $<10^{-10}$$^\dagger$ \\
+ & 35 & RMS\_max (1.0000) & HF3 (0.6289) & 0.3711 & [0.3130, 0.4312] & $<5.0 \times 10^{-5}$ & 0.00140 & $<10^{-10}$$^\dagger$ \\
+ & 30 & RMS\_max (1.0000) & HF3 (0.6456) & 0.3544 & [0.2976, 0.4072] & $<5.0 \times 10^{-5}$ & 0.00140 & $<10^{-10}$$^\dagger$ \\
+ & 25 & RMS\_max (1.0000) & HF3 (0.5797) & 0.4203 & [0.3565, 0.4840] & $<5.0 \times 10^{-5}$ & 0.00140 & $<10^{-10}$$^\dagger$ \\
+ & 20 & RMS\_max (1.0000) & HF3 (0.5724) & 0.4276 & [0.3651, 0.4958] & $<5.0 \times 10^{-5}$ & 0.00140 & $<10^{-10}$$^\dagger$ \\
+ & 15 & RMS\_max (1.0000) & HF3 (0.5750) & 0.4250 & [0.3631, 0.4951] & $<5.0 \times 10^{-5}$ & 0.00140 & $<10^{-10}$$^\dagger$ \\
+ & 10 & RMS\_max (1.0000) & HF3 (0.5411) & 0.4589 & [0.3901, 0.5337] & $<5.0 \times 10^{-5}$ & 0.00140 & $<10^{-10}$$^\dagger$ \\
+\midrule
+\multirow{7}{*}{\shortstack[l]{Harmonics\_Reg\\(THD vs\\HF3)}} & 40 & THD (1.0000) & HF3 (0.9947) & 0.0053 & [0.0020, 0.0097] & $1.00 \times 10^{-4}$ & 0.00140 & $2.09 \times 10^{-3}$$^\dagger$ \\
+ & 35 & THD (1.0000) & HF3 (0.9943) & 0.0057 & [0.0024, 0.0102] & $<5.0 \times 10^{-5}$ & 0.00140 & $1.50 \times 10^{-3}$$^\dagger$ \\
+ & 30 & THD (1.0000) & HF3 (0.9948) & 0.0052 & [0.0019, 0.0095] & $<5.0 \times 10^{-5}$ & 0.00140 & $2.65 \times 10^{-3}$$^\dagger$ \\
+ & 25 & THD (1.0000) & HF3 (0.9941) & 0.0059 & [0.0024, 0.0105] & $<5.0 \times 10^{-5}$ & 0.00140 & $1.27 \times 10^{-3}$$^\dagger$ \\
+ & 20 & THD (0.9999) & HF3 (0.9931) & 0.0068 & [0.0028, 0.0110] & $<5.0 \times 10^{-5}$ & 0.00140 & $3.89 \times 10^{-4}$ \\
+ & 15 & THD (0.9988) & HF3 (0.9817) & 0.0171 & [0.0078, 0.0265] & $<5.0 \times 10^{-5}$ & 0.00140 & $1.22 \times 10^{-4}$ \\
+ & 10 & THD (0.9966) & HF3 (0.9112) & 0.0854 & [0.0625, 0.1107] & $<5.0 \times 10^{-5}$ & 0.00140 & $<10^{-10}$ \\
+\midrule
+\multicolumn{9}{@{}l}{\textit{Secondary exploratory contrast (post-pilot block, $m = 7$ tests)}} \\
+\midrule
+\multirow{7}{*}{\shortstack[l]{Harmonics\_Exp\\(THD vs\\RMS)}} & 40 & THD (1.0000) & RMS (0.9336) & 0.0664 & [0.0435, 0.0939] & $<5.0 \times 10^{-5}$ & 0.00035 & $3.22 \times 10^{-10}$$^\dagger$ \\
+ & 35 & THD (1.0000) & RMS (0.9255) & 0.0745 & [0.0501, 0.1036] & $<5.0 \times 10^{-5}$ & 0.00035 & $<10^{-10}$$^\dagger$ \\
+ & 30 & THD (1.0000) & RMS (0.9227) & 0.0773 & [0.0518, 0.1067] & $<5.0 \times 10^{-5}$ & 0.00035 & $<10^{-10}$$^\dagger$ \\
+ & 25 & THD (1.0000) & RMS (0.8947) & 0.1053 & [0.0747, 0.1385] & $<5.0 \times 10^{-5}$ & 0.00035 & $<10^{-10}$$^\dagger$ \\
+ & 20 & THD (0.9999) & RMS (0.8869) & 0.1130 & [0.0824, 0.1464] & $<5.0 \times 10^{-5}$ & 0.00035 & $<10^{-10}$ \\
+ & 15 & THD (0.9988) & RMS (0.7742) & 0.2246 & [0.1883, 0.2626] & $<5.0 \times 10^{-5}$ & 0.00035 & $<10^{-10}$ \\
+ & 10 & THD (0.9966) & RMS (0.7241) & 0.2725 & [0.2343, 0.3149] & $<5.0 \times 10^{-5}$ & 0.00035 & $<10^{-10}$ \\
+\bottomrule
+\end{tabular*}
+\vspace{4pt}
+\parbox{\textwidth}{\footnotesize Note: Mag. denotes the Magnitude family (RMS\_min, RMS\_max, Fundamental\_Amplitude). $\Delta\text{AUC} = \text{AUC}_{\text{Phys}} - \text{AUC}_{\text{Alt}}$ is evaluated on the 10-seed mixed-SNR XGBoost mean-SHAP ensemble across pattern-matched waveform pairs ($N = 6, 4, 4, 6, 6$ pairs); $\Delta\text{AUC} > 0$ holds in 10/10 individual seeds for every row. $p_{\text{perm}}$ reports one-sided within-pair rank-swap permutation $p$-values ($B = 20{,}000$, Monte Carlo floor $< 5.0 \times 10^{-5}$); $p_{\text{Holm}}$ adjusts separately within the primary ($m = 28$, floor $0.00140$) and secondary ($m = 7$, floor $0.00035$) families (global $m = 35$ floor is $0.00175$). Analytical paired DeLong $p$-values ($p_{\text{DeLong}}$) provide a complementary asymptotic check; $^\dagger$ marks ceiling rows ($\text{AUC}_{\text{Phys}} = 1.0000$) where DeLong boundary variance degenerates, leaving $p_{\text{perm}}$ as the primary inference. At Sag 10~dB, HF3 exhibits a post-hoc statistically significant sign inversion below 0.50 ($\text{AUC}_{\text{Alt}} = 0.4028$, clustered bootstrap 95\% CI $[0.3508, 0.4575]$, DeLong $p_{\text{raw}} = 1.63 \times 10^{-4}$, conservative Bonferroni bound across 35 tests $p = 0.0057$), contributing $0.0972$ to $\Delta\text{AUC} = 0.5972$ (difference above 0.50 equals $0.5000$).}
+\end{table*}

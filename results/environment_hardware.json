@@ -1,0 +1,25 @@
+{
+  "protocol_config_sha256": "51ab5436904ebe9c34c1920ee7dcecbdbe1be4d91561dfa799fb0bc5c0255844",
+  "python_version": "3.11.4",
+  "os_platform": "Windows-10-10.0.26300-SP0",
+  "machine": "AMD64",
+  "processor": "Intel64 Family 6 Model 165 Stepping 2, GenuineIntel",
+  "cpu_logical_cores": 8,
+  "ram_total_gb": 15.84,
+  "library_versions": {
+    "numpy": "2.2.1",
+    "pandas": "3.0.6",
+    "scipy": "1.17.1",
+    "pywt": "1.8.0",
+    "sklearn": "1.9.1",
+    "xgboost": "3.2.0",
+    "shap": "0.51.0",
+    "matplotlib": "3.10.5"
+  },
+  "step01_elapsed_seconds": 11.343,
+  "cpu_brand_name": "Intel(R) Core(TM) i5-10300H CPU @ 2.50GHz",
+  "step02_elapsed_seconds": 181.939,
+  "step03_elapsed_seconds": 1490.697,
+  "step03b_elapsed_seconds": 609.798,
+  "step04_elapsed_seconds": 2.133
+}

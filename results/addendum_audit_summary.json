@@ -1,0 +1,130 @@
+{
+  "protocol_version": "2.0.0",
+  "protocol_config_sha256_full": "51ab5436904ebe9c34c1920ee7dcecbdbe1be4d91561dfa799fb0bc5c0255844",
+  "Seed_Consistency_35_Contrasts": {
+    "total_contrasts": 35,
+    "contrasts_10_of_10_seeds_delta_gt_0": 35,
+    "min_seeds_delta_gt_0": 10,
+    "sign_inversions_alt_lt_05": [
+      {
+        "Contrast": "Sag",
+        "SNR_dB": 10,
+        "Alt_Sig": "HF3",
+        "AUC_Alt_ens": 0.40277777777777785,
+        "Z_Alt_vs_05": -3.7705141006477962,
+        "p_Alt_vs_05_2s": 0.0001629115968413586,
+        "Alt_Boot95_lo": 0.35075666910662934,
+        "Alt_Boot95_hi": 0.4575012608500915
+      }
+    ]
+  },
+  "SNR_Star_Threshold_Sensitivity": {
+    "delta_gt_0.03": {
+      "15dB": 90.0,
+      "10dB": 10.0
+    },
+    "delta_gt_0.05": {
+      "10dB": 86.8,
+      "15dB": 13.2
+    },
+    "delta_gt_0.10": {
+      "10dB": 100.0
+    }
+  },
+  "Dissociation_Formal_Tests": {
+    "all_5groups_x_7SNRs": {
+      "subset": "All 5 groups x 7 SNRs (35 cells)",
+      "n_cells": 35,
+      "spearman_rho": 0.3989074874969064,
+      "p_value_descriptive": 0.01760886520705121,
+      "boot95_ci": [
+        0.3296218487394958,
+        0.4719404832529057
+      ]
+    },
+    "non_HF3_4groups_x_7SNRs": {
+      "subset": "Non-HF3 4 groups x 7 SNRs (28 cells)",
+      "n_cells": 28,
+      "spearman_rho": -0.15656220209568436,
+      "p_value_descriptive": 0.4262628079509072,
+      "boot95_ci": [
+        -0.2928297755883963,
+        -0.007649151614668868
+      ]
+    },
+    "non_HF3_at_10dB": {
+      "subset": "Non-HF3 4 groups at 10 dB (4 cells)",
+      "n_cells": 4,
+      "spearman_rho": 0.6000000000000001,
+      "p_value_descriptive": 0.4,
+      "boot95_ci": [
+        -0.39999999999999997,
+        1.0
+      ]
+    }
+  },
+  "Spearman_SHAP_vs_Margin_Metrics_XGB": {
+    "40dB": {
+      "SHAP_vs_f1": {
+        "rho": 0.9272727272727272,
+        "p_value": 0.00011203450639397583
+      },
+      "SHAP_vs_logloss": {
+        "rho": 0.9757575757575757,
+        "p_value": 1.4675461874042192e-06
+      },
+      "SHAP_vs_rocauc": {
+        "rho": 0.9515151515151514,
+        "p_value": 2.279854920641689e-05
+      }
+    },
+    "10dB": {
+      "SHAP_vs_f1": {
+        "rho": 0.7575757575757575,
+        "p_value": 0.011143446799694208
+      },
+      "SHAP_vs_logloss": {
+        "rho": 0.9515151515151514,
+        "p_value": 2.279854920641689e-05
+      },
+      "SHAP_vs_rocauc": {
+        "rho": 0.8545454545454544,
+        "p_value": 0.0016368033159867156
+      }
+    }
+  },
+  "Error_Profile_40dB_Cooccurrence_Fisher": {
+    "definition_note": "Consistent FN/FP defined as misclassified in >= 5 of 10 seeds (n_FN=20, n_FP=21); per-seed means are 19.0 FN and 20.2 FP.",
+    "FN_Harmonics_and_SagSwell": {
+      "count": 16,
+      "total_FN": 20,
+      "TP_count": 104,
+      "total_TP": 340,
+      "odds_ratio": 9.076923076923077,
+      "p_fisher_2s": 1.4486766340114068e-05
+    },
+    "FP_Harmonics_and_SagSwell": {
+      "count": 19,
+      "total_FP": 21,
+      "TN_count": 101,
+      "total_TN": 339,
+      "odds_ratio": 22.386138613861387,
+      "p_fisher_2s": 3.3586031104815636e-08
+    }
+  },
+  "Metrics_4Regimes_Check": {
+    "xgboost_test_regimes": [
+      "matched_snr",
+      "mixed_snr",
+      "mixed_snr_matched_n",
+      "snr40_only"
+    ],
+    "random_forest_test_regimes": [
+      "matched_snr",
+      "mixed_snr",
+      "mixed_snr_matched_n",
+      "snr40_only"
+    ],
+    "total_summary_rows": 112
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "n_test_40db": 720,
+  "n_positive_transient": 360,
+  "n_negative_transient": 360,
+  "mean_fp_count_per_seed": 20.2,
+  "mean_fn_count_per_seed": 19.0,
+  "consistent_fn_count_ge_50pct_seeds": 20,
+  "consistent_fp_count_ge_50pct_seeds": 21,
+  "fn_by_pattern": {
+    "Sag+Harmonics+Transient": 10,
+    "Swell+Harmonics+Transient": 6,
+    "Sag+Transient": 2,
+    "Swell+Transient": 1,
+    "Harmonics+Transient": 1
+  },
+  "fp_by_pattern": {
+    "Sag+Harmonics": 14,
+    "Swell+Harmonics": 5,
+    "Sag": 1,
+    "Swell": 1
+  },
+  "fn_vs_tp_physical_means": {
+    "trans_amp_pu": {
+      "fn_mean": 0.41716968879294464,
+      "tp_mean": 0.5578924776839953
+    },
+    "trans_freq_hz": {
+      "fn_mean": 510.3181534381648,
+      "tp_mean": 585.0773711262138
+    },
+    "trans_tau_s": {
+      "fn_mean": 0.0067641277134971155,
+      "tp_mean": 0.008252150004395784
+    },
+    "HF_Impulsivity": {
+      "fn_mean": 2.8121664424713457,
+      "tp_mean": 6.239737628983118
+    },
+    "Ew_D3": {
+      "fn_mean": 0.006412876049935209,
+      "tp_mean": 0.004657141429647485
+    },
+    "Ew_D4": {
+      "fn_mean": 0.006033289205282051,
+      "tp_mean": 0.004283850204492661
+    }
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "protocol_version": "2.0.0",
+  "seed_global": 11592026,
+  "seed_domains": {
+    "signal": 1,
+    "noise": 2,
+    "split": 3,
+    "model": 4,
+    "shap": 5,
+    "audit": 6
+  },
+  "signal": {
+    "f_nominal_hz": 60.0,
+    "samples_per_cycle": 128,
+    "cycles": 12,
+    "v_nom_rms_pu": 1.0,
+    "envelope_affects_harmonics": false,
+    "snr_levels_db": [40, 35, 30, 25, 20, 15, 10],
+    "n_per_class": 300,
+    "split_fractions": [0.6, 0.2, 0.2]
+  },
+  "patterns_canonical_order": [
+    "Normal",
+    "Sag",
+    "Swell",
+    "Armonicos",
+    "Transitorio",
+    "Sag+Armonicos",
+    "Swell+Armonicos",
+    "Sag+Transitorio",
+    "Swell+Transitorio",
+    "Armonicos+Transitorio",
+    "Sag+Armonicos+Transitorio",
+    "Swell+Armonicos+Transitorio"
+  ],
+  "pattern_es_to_en": {
+    "Normal": "Normal",
+    "Sag": "Sag",
+    "Swell": "Swell",
+    "Armonicos": "Harmonics",
+    "Transitorio": "Transient",
+    "Sag+Armonicos": "Sag+Harmonics",
+    "Swell+Armonicos": "Swell+Harmonics",
+    "Sag+Transitorio": "Sag+Transient",
+    "Swell+Transitorio": "Swell+Transient",
+    "Armonicos+Transitorio": "Harmonics+Transient",
+    "Sag+Armonicos+Transitorio": "Sag+Harmonics+Transient",
+    "Swell+Armonicos+Transitorio": "Swell+Harmonics+Transient"
+  },
+  "pattern_labels_es": {
+    "Normal": [],
+    "Sag": ["Sag"],
+    "Swell": ["Swell"],
+    "Armonicos": ["Armonicos"],
+    "Transitorio": ["Transitorio"],
+    "Sag+Armonicos": ["Sag", "Armonicos"],
+    "Swell+Armonicos": ["Swell", "Armonicos"],
+    "Sag+Transitorio": ["Sag", "Transitorio"],
+    "Swell+Transitorio": ["Swell", "Transitorio"],
+    "Armonicos+Transitorio": ["Armonicos", "Transitorio"],
+    "Sag+Armonicos+Transitorio": ["Sag", "Armonicos", "Transitorio"],
+    "Swell+Armonicos+Transitorio": ["Swell", "Armonicos", "Transitorio"]
+  },
+  "disturbance_params": {
+    "sag_v_res": [0.10, 0.85],
+    "swell_v": [1.15, 1.80],
+    "sag_inicio_ciclos": [1.0, 3.0],
+    "sag_duracion_ciclos": [1.0, 6.0],
+    "thd_objetivo": [0.05, 0.20],
+    "armonicos_ordenes": [2, 3, 4, 5, 7, 9, 11, 13],
+    "armonicos_cantidad": [2, 4],
+    "trans_inicio_ciclos": [2.0, 5.0],
+    "trans_frec_hz": [300.0, 900.0],
+    "trans_amp_pu": [0.30, 0.80],
+    "trans_tau_s": [0.004, 0.012]
+  },
+  "features": {
+    "wavelet": "db4",
+    "dwt_level": 4,
+    "dwt_mode": "periodization",
+    "harmonic_max_order": 40,
+    "names": [
+      "RMS_min",
+      "RMS_max",
+      "Fundamental_Amplitude",
+      "THD",
+      "Crest_Factor",
+      "Ew_D1",
+      "Ew_D2",
+      "Ew_D3",
+      "Ew_D4",
+      "HF_Impulsivity"
+    ],
+    "families": {
+      "HF3": ["Ew_D3", "Ew_D4", "HF_Impulsivity"],
+      "Magnitude": ["RMS_min", "RMS_max", "Fundamental_Amplitude"],
+      "Contextual": ["THD", "Crest_Factor", "Ew_D1", "Ew_D2"]
+    }
+  },
+  "labels": ["Transient", "Sag", "Swell", "Harmonics"],
+  "training": {
+    "architecture": "binary_relevance",
+    "decision_threshold": 0.5,
+    "seeds": [101, 102, 103, 104, 105, 106, 107, 108, 109, 110],
+    "regimes": ["mixed_snr", "snr40_only", "matched_snr", "mixed_snr_matched_n"],
+    "xgboost_params": {
+      "n_estimators": 100,
+      "max_depth": 5,
+      "learning_rate": 0.1,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "min_child_weight": 1.0,
+      "gamma": 0.0,
+      "reg_lambda": 1.0,
+      "reg_alpha": 0.0,
+      "tree_method": "hist",
+      "objective": "binary:logistic",
+      "eval_metric": "logloss",
+      "enable_categorical": false,
+      "n_jobs": 1
+    },
+    "random_forest_params": {
+      "n_estimators": 100,
+      "max_depth": 12,
+      "min_samples_leaf": 5,
+      "min_samples_split": 2,
+      "max_features": "sqrt",
+      "bootstrap": true,
+      "max_samples": 0.8,
+      "criterion": "gini",
+      "n_jobs": 1
+    }
+  },
+  "audit": {
+    "shap_background_size": 100,
+    "shap_background_seed": 42,
+    "bootstrap_b": 1000,
+    "permutation_paired_b": 20000,
+    "null_control_b": 1000,
+    "f1_permutation_repeats": 50,
+    "snr_star_drop_threshold": 0.05,
+    "alpha": 0.05
+  }
+}

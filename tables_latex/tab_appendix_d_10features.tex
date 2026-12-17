@@ -1,0 +1,40 @@
+\begin{table*}[htbp]
+\centering
+\caption{Per-feature mean absolute TreeSHAP magnitudes and individual permutation losses (10-seed mean $\pm$ SD for $\Delta\text{F1}$, $\Delta\text{LogLoss}$, and $\Delta\text{ROC-AUC}$) for mixed-SNR XGBoost oscillatory transient detection at 40~dB and 10~dB}\label{tab:appendix_d1}
+\scriptsize
+\setlength{\tabcolsep}{2.2pt}
+\renewcommand{\arraystretch}{0.90}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lccccc@{}}
+\toprule
+Feature & $\mathbb{E}[|\phi_j|]$ & Rel. Mass (\%) & $\Delta\text{F1}_{\text{loss}}$ (mean $\pm$ SD) & $\Delta\text{LogLoss}$ (mean $\pm$ SD) & $\Delta\text{ROC-AUC}$ (mean $\pm$ SD) \\
+\midrule
+\multicolumn{6}{@{}l}{\textit{Panel A: 40~dB}} \\
+\midrule
+HF\_Impulsivity & 3.0492 & 33.90 & +0.2732 $\pm$ 0.0057 & +1.2128 $\pm$ 0.0368 & +0.2709 $\pm$ 0.0068 \\
+Ew\_D3 & 2.3100 & 25.68 & +0.2110 $\pm$ 0.0080 & +0.8084 $\pm$ 0.0650 & +0.1790 $\pm$ 0.0131 \\
+Ew\_D4 & 1.2486 & 13.88 & +0.1025 $\pm$ 0.0047 & +0.3000 $\pm$ 0.0332 & +0.0599 $\pm$ 0.0065 \\
+THD & 0.7609 & 8.46 & +0.0192 $\pm$ 0.0026 & +0.0511 $\pm$ 0.0076 & +0.0085 $\pm$ 0.0016 \\
+RMS\_min & 0.6165 & 6.85 & +0.0216 $\pm$ 0.0045 & +0.0906 $\pm$ 0.0090 & +0.0140 $\pm$ 0.0015 \\
+RMS\_max & 0.5221 & 5.81 & +0.0206 $\pm$ 0.0036 & +0.0483 $\pm$ 0.0053 & +0.0077 $\pm$ 0.0009 \\
+Fundamental\_Amplitude & 0.1803 & 2.00 & +0.0020 $\pm$ 0.0034 & +0.0108 $\pm$ 0.0030 & +0.0012 $\pm$ 0.0004 \\
+Ew\_D1 & 0.1130 & 1.26 & +0.0004 $\pm$ 0.0027 & +0.0053 $\pm$ 0.0007 & +0.0007 $\pm$ 0.0001 \\
+Ew\_D2 & 0.1118 & 1.24 & +0.0013 $\pm$ 0.0025 & +0.0037 $\pm$ 0.0015 & +0.0006 $\pm$ 0.0002 \\
+Crest\_Factor & 0.0818 & 0.91 & +0.0012 $\pm$ 0.0022 & +0.0044 $\pm$ 0.0009 & +0.0007 $\pm$ 0.0002 \\
+\midrule
+\multicolumn{6}{@{}l}{\textit{Panel B: 10~dB}} \\
+\midrule
+HF\_Impulsivity & 1.2535 & 42.67 & +0.1715 $\pm$ 0.0065 & +0.3636 $\pm$ 0.0092 & +0.2203 $\pm$ 0.0032 \\
+Ew\_D3 & 0.4351 & 14.81 & +0.0150 $\pm$ 0.0064 & +0.0506 $\pm$ 0.0037 & +0.0419 $\pm$ 0.0030 \\
+Ew\_D4 & 0.4145 & 14.11 & +0.0147 $\pm$ 0.0031 & +0.0421 $\pm$ 0.0050 & +0.0376 $\pm$ 0.0039 \\
+THD & 0.3799 & 12.93 & +0.0089 $\pm$ 0.0035 & +0.0372 $\pm$ 0.0044 & +0.0189 $\pm$ 0.0026 \\
+RMS\_min & 0.1271 & 4.33 & +0.0025 $\pm$ 0.0025 & +0.0060 $\pm$ 0.0021 & +0.0026 $\pm$ 0.0009 \\
+RMS\_max & 0.1761 & 5.99 & +0.0000 $\pm$ 0.0042 & +0.0031 $\pm$ 0.0035 & +0.0002 $\pm$ 0.0027 \\
+Fundamental\_Amplitude & 0.0502 & 1.71 & +0.0000 $\pm$ 0.0031 & +0.0025 $\pm$ 0.0024 & +0.0022 $\pm$ 0.0025 \\
+Ew\_D1 & 0.0399 & 1.36 & -0.0001 $\pm$ 0.0019 & -0.0021 $\pm$ 0.0015 & -0.0026 $\pm$ 0.0017 \\
+Ew\_D2 & 0.0245 & 0.84 & +0.0010 $\pm$ 0.0020 & -0.0004 $\pm$ 0.0012 & -0.0000 $\pm$ 0.0013 \\
+Crest\_Factor & 0.0372 & 1.27 & +0.0010 $\pm$ 0.0028 & +0.0021 $\pm$ 0.0018 & +0.0024 $\pm$ 0.0018 \\
+\bottomrule
+\end{tabular*}
+\vspace{4pt}
+\parbox{\textwidth}{\footnotesize Note: $\mathbb{E}[|\phi_j|]$ (log-odds) and Rel. Mass (\%) correspond to the 10-seed mixed-SNR XGBoost mean-SHAP ensemble. Permutation losses report means $\pm$ between-seed SD across 10 seeds (50 single-feature permutations per seed on the fixed 720-waveform test set).}
+\end{table*}

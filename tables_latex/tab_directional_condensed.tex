@@ -1,0 +1,37 @@
+\begin{table*}[htbp]
+\centering
+\caption{Condensed directional audit matrix across primary ($m = 28$) and secondary exploratory ($m = 7$) disturbance contrasts at key SNR benchmarks}\label{tab:directional_summary}
+\footnotesize
+\setlength{\tabcolsep}{3.2pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llccccc@{}}
+\toprule
+Target Label & Contrast Type & \shortstack{SNR\\(dB)} & \shortstack{Physical Signature\\($\text{AUC}_{\text{Phys}}$)} & \shortstack{Alternative Signature\\($\text{AUC}_{\text{Alt}}$)} & $\Delta\text{AUC}$ & $p_{\text{Holm}}$ \\
+\midrule
+\multicolumn{7}{@{}l}{\textit{Primary contrasts (frozen protocol v2.0.0, $m = 28$ tests)}} \\
+\midrule
+\multirow{3}{*}{Transient} & \multirow{3}{*}{Transient vs Normal} & 40 & HF3 (0.9762) & Magnitude (0.6793) & 0.2969 & 0.00140 \\
+ &  & 15 & HF3 (0.9360) & Magnitude (0.6117) & 0.3243 & 0.00140 \\
+ &  & 10 & HF3 (0.8180) & Magnitude (0.5379) & 0.2800 & 0.00140 \\
+\midrule
+\multirow{3}{*}{Sag} & \multirow{3}{*}{Sag vs Normal} & 40 & RMS\_min (1.0000) & HF3 (0.6149) & 0.3851 & 0.00140 \\
+ &  & 15 & RMS\_min (1.0000) & HF3 (0.5686) & 0.4314 & 0.00140 \\
+ &  & 10 & RMS\_min (1.0000) & HF3 (0.4028) & 0.5972 & 0.00140 \\
+\midrule
+\multirow{3}{*}{Swell} & \multirow{3}{*}{Swell vs Normal} & 40 & RMS\_max (1.0000) & HF3 (0.6226) & 0.3774 & 0.00140 \\
+ &  & 15 & RMS\_max (1.0000) & HF3 (0.5750) & 0.4250 & 0.00140 \\
+ &  & 10 & RMS\_max (1.0000) & HF3 (0.5411) & 0.4589 & 0.00140 \\
+\midrule
+\multirow{3}{*}{Harmonics} & \multirow{3}{*}{\shortstack[l]{Harmonics\_Reg\\(THD vs HF3)}} & 40 & THD (1.0000) & HF3 (0.9947) & 0.0053 & 0.00140 \\
+ &  & 15 & THD (0.9988) & HF3 (0.9817) & 0.0171 & 0.00140 \\
+ &  & 10 & THD (0.9966) & HF3 (0.9112) & 0.0854 & 0.00140 \\
+\midrule
+\multicolumn{7}{@{}l}{\textit{Secondary exploratory contrast (post-pilot block, $m = 7$ tests)}} \\
+\midrule
+\multirow{3}{*}{Harmonics} & \multirow{3}{*}{\shortstack[l]{Harmonics\_Exp\\(THD vs RMS)}} & 40 & THD (1.0000) & RMS (0.9336) & 0.0664 & 0.00035 \\
+ &  & 15 & THD (0.9988) & RMS (0.7742) & 0.2246 & 0.00035 \\
+ &  & 10 & THD (0.9966) & RMS (0.7241) & 0.2725 & 0.00035 \\
+\bottomrule
+\end{tabular*}
+\vspace{4pt}
+\parbox{\textwidth}{\footnotesize Note: $\Delta\text{AUC} = \text{AUC}_{\text{Phys}} - \text{AUC}_{\text{Alt}}$ is evaluated on the 10-seed mixed-SNR XGBoost mean-SHAP ensemble ($\Delta\text{AUC} > 0$ holds in 10/10 individual seeds across all 35 tests). Sag, Swell, and Harmonics\_Reg ($\text{AUC}_{\text{Phys}} \approx 1.0000$) serve as positive controls. $p_{\text{Holm}}$ adjusts one-sided within-pair rank-swap permutation $p$-values ($B = 20{,}000$, Monte Carlo floor $< 5.0 \times 10^{-5}$) separately within the primary ($m = 28$, floor $0.00140$) and secondary ($m = 7$, floor $0.00035$) families. Full 35-row statistics and DeLong checks appear in Table~\ref{tab:appendix_c1}.}
+\end{table*}
