@@ -1,0 +1,24 @@
+{
+  "title": "Auditing Interventional TreeSHAP Explanations in Multi-Label Power Quality Disturbance Classification under Severe Additive Noise",
+  "upload_type": "software",
+  "description": "Official reproducibility package (Release v1.0.0; frozen experimental protocol v2.0.0, canonical protocol_config.json SHA-256 prefix 51ab5436904ebe9c) for the manuscript 'Auditing Interventional TreeSHAP Explanations in Multi-Label Power Quality Disturbance Classification under Severe Additive Noise'. Contains the complete deterministic Python pipeline (01_generate_dataset.py, 02_train_evaluate.py, 03_treeshap_directional_audit.py, 03b_audit_addendum.py, 04_make_figures_tables.py), pinned dependencies, frozen CSV/JSON results, publication vector figures, auto-generated LaTeX tables/macros, and SHA-256 checksums.",
+  "creators": [
+    {
+      "name": "Torres Vacacela, Santiago Fabricio",
+      "affiliation": "Universidad Técnica Estatal de Quevedo",
+      "orcid": "0009-0002-3413-3461"
+    }
+  ],
+  "keywords": [
+    "IEEE Std 1159",
+    "Power quality disturbances",
+    "Multi-label classification",
+    "Interventional TreeSHAP",
+    "Explainable artificial intelligence",
+    "Discrete wavelet transform",
+    "Feature attribution"
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "language": "eng"
+}
