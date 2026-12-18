@@ -1,7 +1,7 @@
 # Auditing Interventional TreeSHAP Explanations in Multi-Label Power Quality Disturbance Classification under Severe Additive Noise
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-<!-- Zenodo DOI badge will be added right after Release v1.0.0 -->
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25362451.svg)](https://doi.org/10.5281/zenodo.25362451)
 
 Official reproducibility package (**Repository Release `v1.0.0`**, archiving **Frozen Experimental Protocol `v2.0.0`**) for the manuscript:
 
